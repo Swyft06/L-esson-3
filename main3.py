@@ -1,0 +1,11 @@
+import cv2
+image = cv2.imread("pikachu.png")
+cv2.imshow("Original image",image)
+rotatedimg1 = cv2.rotate(image,cv2.ROTATE_90_CLOCKWISE)
+cv2.imshow("img2",rotatedimg1)
+rotatedimg2 = cv2.rotate(image,cv2.ROTATE_90_COUNTERCLOCKWISE)
+cv2.imshow("img3",rotatedimg2)
+rotatedimg3 = cv2.rotate(image,cv2.ROTATE_180)
+cv2.imshow("img4",rotatedimg3)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
